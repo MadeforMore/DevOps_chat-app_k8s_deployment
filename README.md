@@ -16,6 +16,11 @@ It supports one-on-one and group messaging, media sharing, and user status updat
 
 ![Architecture Diagram](https://github.com/user-attachments/assets/f845a188-8e70-42f7-8577-30af38e83053)
 
+## 🚀 Kubernetes Architecture
+<img width="970" height="379" alt="Screenshot 2025-10-07 225930" src="https://github.com/user-attachments/assets/1940cb05-01f1-4f0d-8217-b07eb43cbf02" />
+
+---
+
 ### 🔧 Components Overview
 
 * **Frontend (React + TailwindCSS):**
