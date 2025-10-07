@@ -1,0 +1,47 @@
+Minikube Kubernetes Deployment Commands
+
+1. Apply Namespace Configuration
+minikube kubectl -- apply -f namespace.yml
+(Creates the namespace defined in namespace.yml.)
+
+2. Verify Namespace Creation
+minikube kubectl -- get ns
+(Lists all namespaces to confirm the new one exists.)
+
+3. Apply Persistent Volume Configuration for MongoDB
+minikube kubectl -- apply -f mongodb-pv.yml
+(Creates the persistent volume for MongoDB.)
+
+4. Apply Persistent Volume Claim for MongoDB
+minikube kubectl -- apply -f mongodb-pvc.yml
+(Claims the persistent volume for MongoDB usage.)
+
+5. Check if a Port is in Use (Optional)
+sudo lsof -i :<port-number>
+(Checks if a specific port is currently in use - replace <port-number> with actual port.)
+
+6. Apply All Kubernetes Configurations in Current Directory
+minikube kubectl -- apply -f .
+(Applies all YAML files in the current directory.)
+
+7. Verify Pod Status in the chat-app Namespace
+minikube kubectl -- get pods -n chat-app
+(Lists all pods running in the chat-app namespace.)
+
+8. Port Forwarding for Backend and Frontend Services
+
+- Forward backend service port:
+minikube kubectl -- port-forward service/backend -n chat-app 5001:5001 &
+
+- Forward frontend service port:
+minikube kubectl -- port-forward service/frontend -n chat-app 8080:80 &
+
+(These commands forward ports from Minikube services to your local machine for access.)
+
+9. Access the Services in Your Browser
+
+- Frontend UI:
+https://localhost:8080
+
+- Backend API:
+https://localhost:5001
