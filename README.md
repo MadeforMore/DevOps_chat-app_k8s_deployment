@@ -189,7 +189,7 @@ If you find this project helpful, please **⭐ star this repository** to show su
 ## 🌐 Connect
 
 👨‍💻 **Developer:** Aryan Thite
-📧 **Email:** [[your.email@example.com](thitearyan1224@gmail.com)]
+📧 **Email:** [[thitearyan1224@gmail.com](thitearyan1224@gmail.com)]
 ⭐ **GitHub:** [github.com/AryanThite](https://github.com/madeformore)
 
 ---
